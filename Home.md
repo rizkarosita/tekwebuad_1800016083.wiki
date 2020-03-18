@@ -17,8 +17,9 @@ Nodejs adalah perangkat lunak yang didesain untuk mengembangkan aplikasi berbasi
 5. Jika install sudah berhasil maka aplikasi dapat dijalankan.
 
 # Installasi jika sudah terpasang
-![](https://drive.google.com/open?id=1jjPxTuPV91VhWzzTkw_R1VTKuFwq8T6S)
+https://drive.google.com/open?id=1jjPxTuPV91VhWzzTkw_R1VTKuFwq8T6S
 
 # tautan repostori dan kelas praktikum
 https://github.com/rizkarosita/tekwebuad_1800016083
+
 kelas praktikum : D
