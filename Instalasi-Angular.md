@@ -28,7 +28,7 @@ https://drive.google.com/open?id=1OGBkvFNzoIPYTK9PkRPnTXztMnGD9Api
 https://drive.google.com/open?id=1PzbfeS8nXWZsTDyCnERNwVmBsyevTVM5
 9. Langkah terakhir tuliskan perintah $ git push -u origin master untuk langkah terakhir dan memasukkan email serta password Github 
 https://drive.google.com/open?id=1iFSadeLK4qxpSLN0mffx7pCj_dtUf4YW
-10. Setelah itu tampilan Guthub pada code akan berubah menjadi seperti di bawah ini
+10. Setelah itu tampilan Github pada code akan berubah menjadi seperti di bawah ini
 https://drive.google.com/open?id=17q2WDFEtrey7yX28J2X_gWTtwYAEd0UZ dan https://drive.google.com/open?id=1U2VgacefwO33W0uZEaKdOveVJkzEOtAc
 
 
