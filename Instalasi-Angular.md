@@ -1,5 +1,4 @@
-# Instalasi Angular
-###Langkah-langkah pengerjaan
+# Langkah-Langkah Pengerjaan
 
 #### Melakukan instalasi Angular terlebih dahulu menggunakan cmd
 1. Sebelumnya cek terlebih dahulu sudah terinstall atau belum aplikasi Angularnya dengan menggunakan perintah ng --version, jika sudah maka akan muncul keterangan menggunakan atau menginstall Angular CLI versi berapa. Jika belum install maka dapat menggunakan perintah npm install -g @angular/cli. 
