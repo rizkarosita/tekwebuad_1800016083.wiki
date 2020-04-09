@@ -65,7 +65,41 @@
 14. Maka tampilan akan menjadi seperti di bawah ini :
     ![21](https://user-images.githubusercontent.com/62317649/78900117-95837d80-7aa0-11ea-9072-6fb0de68397c.PNG)
 
-15. 
+15. Jika sudah kemudian tambahkan coding menu pada app.module.ts
+    ![22](https://user-images.githubusercontent.com/62317649/78901518-a208d580-7aa2-11ea-985b-e532523bbfc4.PNG)
+
+16. Kemudian tambahkan coding menu pada app.component.html. Perhatikan baik-baik dalam penempatan tambahan coding karena dapat mempengaruhi hasil.
+
+    ![23](https://user-images.githubusercontent.com/62317649/78912046-56a9f380-7ab1-11ea-9775-ecc4bd5b57a5.PNG)
+
+17. Maka tampilan localhost akan menjadi seperti ini:
+    ![24](https://user-images.githubusercontent.com/62317649/78912299-a12b7000-7ab1-11ea-9b1c-8d726dd63d6f.PNG)
+
+18. Lalu membuat modul dialog tambahkan pada app.module.ts, seperti di bawah ini:
+    
+     ![25](https://user-images.githubusercontent.com/62317649/78913077-a937df80-7ab2-11ea-8261-1c6528326e7f.PNG)
+
+19. Selanjutnya tambahkan component baru untuk dialog melalui terminal ng generate component tambah-alamat, maka akan menjadi seperti di bawah ini:
+
+    ![26](https://user-images.githubusercontent.com/62317649/78913476-4135c900-7ab3-11ea-82b2-6745191e3019.PNG)
+
+20. Komponen baru yang sudah ditambahkan secara otomatis menambahkan kode baru pada app.module.ts
+    ![27](https://user-images.githubusercontent.com/62317649/78913951-f8cadb00-7ab3-11ea-931b-cc5f811b8b60.PNG)
+
+21. Karena komponen tersebut akan ditampilkan sebagai Dialog, maka kita perlu menambahkan pada atribut seperti di bawah ini pada app.module.ts
+   
+     ![28](https://user-images.githubusercontent.com/62317649/78914679-f3ba5b80-7ab4-11ea-8ef8-215dd7cc3bb4.PNG)
+
+22. Untuk mendesain HTML maka tambahkan alamat baru pada file tambah-alamat.component.html.
+
+    ![29](https://user-images.githubusercontent.com/62317649/78915744-96bfa500-7ab6-11ea-93fa-c59de508f0b0.PNG)
+
+23. Kemudian tambahkan perintah untuk menampilkan dialog dengan menambahkan code pada app.component.ts
+
+    
+
+ 
+     
 
 
 
