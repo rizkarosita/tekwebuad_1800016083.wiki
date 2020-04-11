@@ -146,10 +146,126 @@
 
      ![17](https://user-images.githubusercontent.com/62317649/79002200-2417fd80-7b7a-11ea-95bd-604e645903ab.PNG)
 
-###
+### Mengatur Koneksi HTTP Angular
+1. Yang kita lakukan adalah memasang modul HTTP pada app.module.ts, seperti di bawah ini:
 
+   ![1](https://user-images.githubusercontent.com/62317649/79035349-c6ba9580-7be7-11ea-8fdd-7dd0d7f329f1.PNG)
+
+2. Setelah itu membuat api.servise.ts dengan perintah ng g services api
+
+   ![2](https://user-images.githubusercontent.com/62317649/79035378-22851e80-7be8-11ea-80c4-23bc21f2cf32.PNG)
+
+3. Jika sudah kemudian, tuliskan coding sesuai dengan module pada api.service.ts
+
+   ![3](https://user-images.githubusercontent.com/62317649/79035417-96272b80-7be8-11ea-95cb-ffcfab437a4f.PNG)
+
+4. Selanjutnya membuat fungsi pada api.service.ts
+
+   ![4](https://user-images.githubusercontent.com/62317649/79035454-16e62780-7be9-11ea-88e6-f7370d0f553e.PNG)
+
+5. Kemudian tambahkan code sesuai pada modul di app.component.ts
+
+   ![6](https://user-images.githubusercontent.com/62317649/79036112-1b154380-7bef-11ea-9023-1bb3dd8a8f2d.PNG)
+
+6. Jika sudah semua, kemudian buka aplikasi xampp untuk mengaktifkan apache dan mysql. Baru pada localhost:4200 tekan ctrl+shift+i kemudian klik status, jika masih merah pada status tandanya belum aktif, jika sudah aktif maka tandanya akan seperti di bawah ini:
+
+   ![7](https://user-images.githubusercontent.com/62317649/79036246-975c5680-7bf0-11ea-900a-48b630c43ae5.PNG)
+
+###Menyediakan Data pada API
+1. Membuat database dengan menggunakan alamat localhost/phpmyadmin, database yang baru dengan nama buku_alamat.
+
+   ![9](https://user-images.githubusercontent.com/62317649/79042360-4749b800-7c21-11ea-947f-d8e06c3c9351.PNG)
+
+2. Kemudian pada Nama diisikan dnegan alamat kemudian pada kolom dituliskan 8, lalu kirim
+
+   ![10](https://user-images.githubusercontent.com/62317649/79042398-c6d78700-7c21-11ea-8052-fcaa1fd4db28.PNG)
+
+3. Lalu isikan tabel tersebut 8 kolom yang berisi id, nama, hp, email, alamat, kota, provinsi, kode_pos
+
+   ![11](https://user-images.githubusercontent.com/62317649/79042729-33ec1c00-7c24-11ea-948c-6dcae43b33ab.PNG)
+
+4. Jika sudah akan menjadi detail dari kolom alamat, jangan lupa untuk menjadikan id sebagai primary
+
+   ![12](https://user-images.githubusercontent.com/62317649/79042833-31d68d00-7c25-11ea-88ef-874fb7eb339c.PNG)
+
+5. Kemudian klik/centang id pilih ubah dan centang A_I dan kirim.
+
+   ![13](https://user-images.githubusercontent.com/62317649/79042917-db1d8300-7c25-11ea-8da5-9bf753d5d4d4.PNG)
+
+6. Kemudian isikan SQL seperti di bawah ini
+
+   ![14](https://user-images.githubusercontent.com/62317649/79043118-68150c00-7c27-11ea-9e96-54e18a36f861.PNG)
+
+7. Lalu isikan pada database dengan nama database yang sudah dibuat tadi pada database.php
+
+   ![15](https://user-images.githubusercontent.com/62317649/79043374-fd64d000-7c28-11ea-9c65-43be60585809.PNG)
+
+8. Lalu buka file Api.php
+
+   ![16](https://user-images.githubusercontent.com/62317649/79043514-d35fdd80-7c29-11ea-88b4-71998494f97e.PNG)
+
+###Menampilkan Data pada Aplikasi Angular
+1. Pertama update file api.service.ts seperti di bawah ini
+
+   ![2](https://user-images.githubusercontent.com/62317649/79043716-12daf980-7c2b-11ea-831d-86012b0d1eaa.PNG)
+
+2. Kemudian update juga pada app.component.ts
+
+   ![4](https://user-images.githubusercontent.com/62317649/79044527-d231af00-7c2f-11ea-84c0-12c2b52ed0d9.PNG)
+   
+3. Lalu jalankan pada localhost dengan ctrl+shift+i, lihat bagian network file data
+
+   ![4](https://user-images.githubusercontent.com/62317649/79044418-3b64f280-7c2f-11ea-96ae-2dd1cc673933.PNG)
+
+4. Kemudian tambahkan coding sesuai pada modul pada app.component.html
+
+   ![6](https://user-images.githubusercontent.com/62317649/79045377-f8a61900-7c34-11ea-879f-173480d346a4.PNG)
+
+5. Maka tampilan akan menjadi seperti di bawah ini:
+
+   ![5](https://user-images.githubusercontent.com/62317649/79045322-b086f680-7c34-11ea-9933-205a756899b9.PNG)
+
+
+### Menambahkan Data Baru
+1. Buka kembali file api.service.ts dan sesuaikan dengan kode yang ada di modul
+
+   ![1](https://user-images.githubusercontent.com/62317649/79045618-48391480-7c36-11ea-8999-e02efc66ca1c.PNG)
+
+2. Kemudian tambahkan kode sesuai modul pada file tambah-alamat.component.ts
+
+   ![2](https://user-images.githubusercontent.com/62317649/79045917-f2fe0280-7c37-11ea-925c-3a9331f21452.PNG)
+
+3. Kemudian tambahkan kode sesuai modul pada file tambah-alamat.component.html
+
+   ![3](https://user-images.githubusercontent.com/62317649/79046123-2725f300-7c39-11ea-85cc-bdf6d4599f04.PNG)
  
+4. Jika sudah kemudian tambahkan pada app.module.ts
 
+   ![4](https://user-images.githubusercontent.com/62317649/79046628-5d18a680-7c3c-11ea-9ac1-2f10b7ed8302.PNG)
+
+### Membuat List Daftar Alamat Otomatis Diperbarui
+   Tambahkan kode pada file app.component.ts
+   
+   ![5](https://user-images.githubusercontent.com/62317649/79046754-ed56eb80-7c3c-11ea-8663-fd17b35f22e0.PNG)
+
+### Menampilkan Data
+1. Sesuaikan trigger pada app.component.html
+
+   ![6](https://user-images.githubusercontent.com/62317649/79046833-4fafec00-7c3d-11ea-829f-ed261865b7bd.PNG)
+
+2. Tambahkan kode pada app.component.ts sesuaikan dengan modul
+
+   ![7](https://user-images.githubusercontent.com/62317649/79046930-d238ab80-7c3d-11ea-8302-e4b50a7294ab.PNG)
+
+3. Tambahkan kode pada detail-alamat.compone.ts sesuaikan dengan modul
+
+   ![8](https://user-images.githubusercontent.com/62317649/79047169-3c058500-7c3f-11ea-94f9-6b4add8bef87.PNG)
+
+4. Lalu tambahkan kode sesuai modul pada file detail-alamat.component.html
+
+   ![9](https://user-images.githubusercontent.com/62317649/79047324-1927a080-7c40-11ea-99a0-38590277e24d.PNG)
+
+5. 
 
 
 
