@@ -147,6 +147,7 @@
      ![17](https://user-images.githubusercontent.com/62317649/79002200-2417fd80-7b7a-11ea-95bd-604e645903ab.PNG)
 
 ### Mengatur Koneksi HTTP Angular
+
 1. Yang kita lakukan adalah memasang modul HTTP pada app.module.ts, seperti di bawah ini:
 
    ![1](https://user-images.githubusercontent.com/62317649/79035349-c6ba9580-7be7-11ea-8fdd-7dd0d7f329f1.PNG)
@@ -172,6 +173,7 @@
    ![7](https://user-images.githubusercontent.com/62317649/79036246-975c5680-7bf0-11ea-900a-48b630c43ae5.PNG)
 
 ###Menyediakan Data pada API
+
 1. Membuat database dengan menggunakan alamat localhost/phpmyadmin, database yang baru dengan nama buku_alamat.
 
    ![9](https://user-images.githubusercontent.com/62317649/79042360-4749b800-7c21-11ea-947f-d8e06c3c9351.PNG)
@@ -205,6 +207,7 @@
    ![16](https://user-images.githubusercontent.com/62317649/79043514-d35fdd80-7c29-11ea-88b4-71998494f97e.PNG)
 
 ###Menampilkan Data pada Aplikasi Angular
+
 1. Pertama update file api.service.ts seperti di bawah ini
 
    ![2](https://user-images.githubusercontent.com/62317649/79043716-12daf980-7c2b-11ea-831d-86012b0d1eaa.PNG)
@@ -227,13 +230,14 @@
 
 
 ### Menambahkan Data Baru
+
 1. Buka kembali file api.service.ts dan sesuaikan dengan kode yang ada di modul
 
    ![1](https://user-images.githubusercontent.com/62317649/79045618-48391480-7c36-11ea-8999-e02efc66ca1c.PNG)
 
 2. Kemudian tambahkan kode sesuai modul pada file tambah-alamat.component.ts
 
-   ![2](https://user-images.githubusercontent.com/62317649/79045917-f2fe0280-7c37-11ea-925c-3a9331f21452.PNG)
+   ![10](https://user-images.githubusercontent.com/62317649/79068697-028e5180-7cf3-11ea-975c-6db21ba6675a.PNG)
 
 3. Kemudian tambahkan kode sesuai modul pada file tambah-alamat.component.html
 
@@ -244,11 +248,13 @@
    ![4](https://user-images.githubusercontent.com/62317649/79046628-5d18a680-7c3c-11ea-9ac1-2f10b7ed8302.PNG)
 
 ### Membuat List Daftar Alamat Otomatis Diperbarui
+
    Tambahkan kode pada file app.component.ts
    
    ![5](https://user-images.githubusercontent.com/62317649/79046754-ed56eb80-7c3c-11ea-8663-fd17b35f22e0.PNG)
 
 ### Menampilkan Data
+
 1. Sesuaikan trigger pada app.component.html
 
    ![6](https://user-images.githubusercontent.com/62317649/79046833-4fafec00-7c3d-11ea-829f-ed261865b7bd.PNG)
@@ -259,13 +265,59 @@
 
 3. Tambahkan kode pada detail-alamat.compone.ts sesuaikan dengan modul
 
-   ![8](https://user-images.githubusercontent.com/62317649/79047169-3c058500-7c3f-11ea-94f9-6b4add8bef87.PNG)
+   ![12](https://user-images.githubusercontent.com/62317649/79069465-a9c1b780-7cf8-11ea-8d63-20e242f73dde.PNG)
 
 4. Lalu tambahkan kode sesuai modul pada file detail-alamat.component.html
 
    ![9](https://user-images.githubusercontent.com/62317649/79047324-1927a080-7c40-11ea-99a0-38590277e24d.PNG)
 
-5. 
+
+###Memperbarui Data
+
+1.  Edit data sesuai modul tambahkan coding seperti di bawah ini 
+    
+    ![13](https://user-images.githubusercontent.com/62317649/79070972-29ed1a80-7d03-11ea-91cf-ad8ae7862f1f.PNG)
+
+2. Jika sudah sesuaikan code pada app.component.ts
+ 
+   ![14](https://user-images.githubusercontent.com/62317649/79071106-05457280-7d04-11ea-8592-94f4cde7e7ec.PNG)
+
+3. Kemudian tambahkan coding sesuai pada modul pada file tambah-alamat.component.ts
+
+   ![15](https://user-images.githubusercontent.com/62317649/79071572-b2b98580-7d06-11ea-9f79-a53a8b9c89b0.PNG)
+
+4. Kemudian sesuaikan coding pada file app.component.ts
+ 
+   ![16](https://user-images.githubusercontent.com/62317649/79071650-193ea380-7d07-11ea-8f8f-5b7438890282.PNG)
+
+5. Ketika kita menambahkan ubah pada api, maka di cmd akan error karena belum ditambahkan di file api.service.ts
+   
+   ![17](https://user-images.githubusercontent.com/62317649/79072015-f1e8d600-7d08-11ea-93e5-a110cbaf675a.PNG)
+
+6. Maka Kita Perlu untuk menambahkan seperti di bawah ini
+
+  ![18](https://user-images.githubusercontent.com/62317649/79072049-1e045700-7d09-11ea-9e10-c3bfa94173d3.PNG)
+
+### Menghapus Data
+
+1. Sesuaikan kode dengan modul pada file app.component.ts
+
+   ![21](https://user-images.githubusercontent.com/62317649/79072458-5016b880-7d0b-11ea-82b9-0934722ef62f.PNG)
+
+2. Pastikan tombol sudah dilengkapi paramter id
+
+   ![20](https://user-images.githubusercontent.com/62317649/79072178-cca89780-7d09-11ea-8688-91064a7f3524.PNG)
+
+###Mendistribusikan Aplikasi ke Website
+
+1. Tuliskan perintah ng build --base-href ./
+
+   ![22](https://user-images.githubusercontent.com/62317649/79072603-25792f80-7d0c-11ea-9f79-abb268fee887.PNG)
+
+2. Kemudian pindahkan isi folder pada htdocs di xampp dengan nama folder buku-alamat.
+
+   ![23](https://user-images.githubusercontent.com/62317649/79072712-aa644900-7d0c-11ea-88b4-ea518937cdb2.PNG)
+
 
 
 
