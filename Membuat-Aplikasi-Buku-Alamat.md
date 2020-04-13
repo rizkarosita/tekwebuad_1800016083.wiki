@@ -186,7 +186,7 @@
 
    ![7](https://user-images.githubusercontent.com/62317649/79036246-975c5680-7bf0-11ea-900a-48b630c43ae5.PNG)
 
-###Menyediakan Data pada API
+### Menyediakan Data pada API
 
 1. Membuat database dengan menggunakan alamat localhost/phpmyadmin, database yang baru dengan nama buku_alamat.
 
@@ -220,7 +220,7 @@
 
    ![16](https://user-images.githubusercontent.com/62317649/79043514-d35fdd80-7c29-11ea-88b4-71998494f97e.PNG)
 
-###Menampilkan Data pada Aplikasi Angular
+### Menampilkan Data pada Aplikasi Angular
 
 1. Pertama update file api.service.ts seperti di bawah ini
 
@@ -286,7 +286,7 @@
    ![9](https://user-images.githubusercontent.com/62317649/79047324-1927a080-7c40-11ea-99a0-38590277e24d.PNG)
 
 
-###Memperbarui Data
+### Memperbarui Data
 
 1.  Edit data sesuai modul tambahkan coding seperti di bawah ini 
     
@@ -322,7 +322,7 @@
 
    ![20](https://user-images.githubusercontent.com/62317649/79072178-cca89780-7d09-11ea-8688-91064a7f3524.PNG)
 
-###Mendistribusikan Aplikasi ke Website
+### Mendistribusikan Aplikasi ke Website
 
 1. Tuliskan perintah ng build --base-href ./
 
@@ -331,6 +331,36 @@
 2. Kemudian pindahkan isi folder pada htdocs di xampp dengan nama folder buku-alamat.
 
    ![23](https://user-images.githubusercontent.com/62317649/79072712-aa644900-7d0c-11ea-88b4-ea518937cdb2.PNG)
+
+### Hasil akhir
+
+1. Ketika menambahkan tambah alamat
+
+   ![24](https://user-images.githubusercontent.com/62317649/79089025-bc76d380-7d6e-11ea-9acf-6b325adf2d6e.PNG)
+
+2. Tampilan sesudah di tambah alamat
+
+   ![25](https://user-images.githubusercontent.com/62317649/79089063-e203dd00-7d6e-11ea-9820-1e5ff9e4d48e.PNG)
+
+3. Tampilan di lihat pada detail
+
+   ![26](https://user-images.githubusercontent.com/62317649/79089096-05c72300-7d6f-11ea-8bdd-09572dc17488.PNG
+
+4. Kemudian kita edit Kota menjadi Bantul, dan di lihat dari detail
+
+   ![27](https://user-images.githubusercontent.com/62317649/79089188-5fc7e880-7d6f-11ea-875b-72f01429b76f.PNG)
+
+5. Lalu kita pilih delete
+
+   ![28](https://user-images.githubusercontent.com/62317649/79089202-7a9a5d00-7d6f-11ea-9354-f1b710a2a46c.PNG)
+
+6. Tampilan akhir setelah di hapus
+
+   ![29](https://user-images.githubusercontent.com/62317649/79089217-930a7780-7d6f-11ea-988a-39e1498f7544.PNG)
+
+
+SEKIAN ATAS BEBERAPA HARI IBADAH NGODING, SEMOGA DIBERIKAN KESEHATAN UNTUK KITA SEMUA
+SEKIAN DAN TERIMA KASIH :).
 
 
 
